@@ -178,14 +178,14 @@ def course_recommender(course_list):
 #CONNECT TO DATABASE
 
 # Ensure database exists before connecting to it
-_server_conn = pymysql.connect(host='localhost', user='root', password='AshokUma2627@#')
+_server_conn = pymysql.connect(host='localhost', user='root', password='#######')
 _server_cursor = _server_conn.cursor()
 _server_cursor.execute("CREATE DATABASE IF NOT EXISTS cv;")
 _server_conn.commit()
 _server_cursor.close()
 _server_conn.close()
 
-connection = pymysql.connect(host='localhost',user='root',password='AshokUma2627@#',db='cv')
+connection = pymysql.connect(host='localhost',user='root',password='##########',db='cv')
 cursor = connection.cursor()
 
 def insert_data(name,email,res_score,timestamp,no_of_pages,reco_field,cand_level,skills,recommended_skills,courses):
